@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.border{
+    
+    margin: 3px;
+}
+
+.flex{
+    display: flex;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.items-center{
+    text-align: center;
+}
+.bg-grey{
+    background-color: #121212;
+}
+.borRad{
+    border-radius: 8px;
+}
+.bg-wht{
+   background-color: #202020;
+}
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3e3e3e;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3e3e3e; /* Spotify green on hover */
+}

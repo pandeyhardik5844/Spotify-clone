@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="logo.svg" alt="spotify" class="logo invert">
+            <img  src="home.svg" alt="home" class="homelogo invert">
+            <div class="search-box">
+                <input type="text" placeholder="What do you want to play?">
+            </div>
+        </div>
+
+        <div class="nav-right">
+            <a class="btn2" href="#">Premium</a>
+            <a class="btn2" href="#">Support</a>
+            <a class="btn2" href="#">Download</a>
+
+            <button class="installbtn">Install App</button>
+            <button class="signupbtn">Sign up</button>
+            <button class="btn">Log in</button>
+        </div>
+    </nav>
+    <div class="container flex">
+        <div class="left border bg-grey borRad">
+            <div class="close">
+                <img class="invert" src="close.svg" alt="">
+            </div>
+            <div class="heading">
+                <h2>your library</h2>
+                
+                    
+                
+            </div>
+            <div class="songlist">
+                <ul>
+                    <li>
+                        <img class="invert" src="music.svg" alt="">
+                        <div class="songinfo">
+                            <div>song name</div>
+                            <div>song artist</div>
+                        </div>
+                        <img class="invert" src="play.svg" alt="">
+                    </li>
+                </ul>
+            </div>
+            <div class="footer">
+                <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+                <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety &amp; Privacy Center</a>
+                <a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a>
+
+                <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a>
+                <a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a>
+                <a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+            </div>
+        </div>
+        <div class="right border bg-wht borRad flex">
+            <div class="heading2">
+                <h1>Trending Songs</h1>
+                <img class="invert hamburger" src="hamburger.svg" alt="">
+                <div class="cardContainer">
+                    <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02a0b438fddc00f8525e85c9fd" alt="img">
+                        <h2>Jaiye Sajana</h2>
+                        <p>Shashwat Sachdev, Jasmine Sandlas</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e025ebe6cbd74a47a5e8ea88985" alt="img">
+                        <h2>Harleys in Hawai</h2>
+                        <p>Katy Perry</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e022ee6259a91835039a96dc674" alt="img">
+                        <h2>Ranjha</h2>
+                        <p>Diljit</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02f5f2a6705dfe3c2fe11028c8" alt="img">
+                        <h2>Pavazaha Malli</h2>
+                        <p>Shruti Hasan</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02ad140d31838696a7ba2d2c4b" alt="img">
+                        <h2>Kitab</h2>
+                        <p>Mr. Dutt</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e025182ea98b2ea623977917597" alt="img">
+                        <h2>Shree Hanuman Chalisa</h2>
+                        <p>Hariharan</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src=https://i.scdn.co/image/ab67616d00001e02f1d02a6cec967f8b6b78f76e alt="img">
+                        <h2>Beauty and a Beat</h2>
+                        <p>Justin Bieber</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src=https://i.scdn.co/image/ab67616d00001e02391478367725de02c678a358 alt="img">
+                        <h2>Moves</h2>
+                        <p>Shubh</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src=https://i.scdn.co/image/ab67616d00001e027ff6a68a330e81721829ec01 alt="img">
+                        <h2>Bangles</h2>
+                        <p>Sanju Rathod</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02dfc0fef29ebd7794f2ffe4f6" alt="img">
+                        <h2>VOGUE</h2>
+                        <p>Guru Randhava</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02c25b53f0a34aa1bb4f77cb3e" alt="img">
+                        <h2>drop dead</h2>
+                        <p>Olivia Rodrigo</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg viewBox="0 0 24 24" width="48" height="48" style="cursor:pointer; transition:0.2s;">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M9 7.5L16 12L9 16.5V7.5Z" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e0224cf458ef905402e43dacb7e" alt="img">
+                        <h2>Zulfein</h2>
+                        <p>Mehul Mahesh</p>
+                    </div>
+                    <div class="playbar">
+                        <div class="seekbar">
+                            <div class="circle">
+
+                            </div>
+                        </div>
+                        <div class="songbar">
+                            <div class="songinfo2">
+
+                            </div>
+                            <div class="songbuttons">
+                                <img width="35px" id="previous" class="invert" src="previous.svg" alt="">
+                                <img width="35px" id="play" class="invert" src="play.svg" alt="">
+                                <img width="35px" id="next" class="invert" src="next.svg" alt="">
+
+                            </div>
+                            <div class="timevol">
+                            <div class="songtime">
+                            </div>
+                            <div class="vol">
+                                <img width="30px" class="invert" src="vol.svg" alt="">
+                                <div class="range">
+                                    <input type="range" name="vol" id="">
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
